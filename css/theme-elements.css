@@ -2776,16 +2776,17 @@ html.sticky-header-active .hamburguer-btn.hamburguer-btn-sticky-dark .close span
 	--hover: var(--primary--200);
 	background-color: var(--primary);
 	border-color: var(--primary) var(--primary) var(--primary-300);
-	color: var(--primary-inverse);
+	color: var(--light);
 }
 
 .btn-primary:hover, .btn-primary.hover {
-	border-color: var(--primary--200) var(--primary--200) var(--primary);
-	color: var(--primary-inverse);
+	border-color: var(--secondary--200) var(--secondary--200) var(--secondary);
+	color: var(--dark);
 }
 
 .btn-primary:hover:not(.bg-transparent), .btn-primary.hover:not(.bg-transparent) {
-	background-color: var(--primary--200);
+	background-color: var(--secondary);
+	color: var(--dark);
 }
 
 .btn-primary:focus, .btn-primary.focus {
@@ -2828,19 +2829,19 @@ html.sticky-header-active .hamburguer-btn.hamburguer-btn-sticky-dark .close span
 }
 
 .btn-secondary {
-	--hover: var(--secondary--200);
+	--hover: var(--primary);
 	background-color: var(--secondary);
 	border-color: var(--secondary) var(--secondary) var(--secondary-300);
-	color: var(--secondary-inverse);
+	color: var(--dark);
 }
 
 .btn-secondary:hover, .btn-secondary.hover {
-	border-color: var(--secondary--200) var(--secondary--200) var(--secondary);
-	color: var(--secondary-inverse);
+	border-color: var(--primary--200) var(--primary--200) var(--primary);
+	color: var(--light);
 }
 
 .btn-secondary:hover:not(.bg-transparent), .btn-secondary.hover:not(.bg-transparent) {
-	background-color: var(--secondary--200);
+	background-color: var(--primary);
 }
 
 .btn-secondary:focus, .btn-secondary.focus {
@@ -10297,7 +10298,7 @@ input[type="search" i]::-webkit-search-cancel-button {
 
 /* Headings */
 h1, h2, h3, h4, h5, h6 {
-	color: var(--dark);
+	color: var(--light);
 	font-weight: 200;
 	letter-spacing: -.05em;
 	margin: 0;

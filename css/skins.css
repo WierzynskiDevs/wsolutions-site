@@ -2,27 +2,28 @@
 :root {
   --border-radius: 0;
   --border-radius2x: 0;
-  --default: #777;
+  --default: #ededed;
 }
+
 /* Skin Colors */
 :root {
   --primary: #6B00E4;
-  --primary-100: #e3ae04;
-  --primary-200: #d6a503;
-  --primary-300: #ca9b03;
-  --primary--100: #fbc71e;
-  --primary--200: #fcca2b;
-  --primary--300: #fccd37;
-  --primary-rgba-0: rgba(251, 193, 5, 0);
-  --primary-rgba-10: rgba(251, 193, 5, 0.1);
-  --primary-rgba-20: rgba(251, 193, 5, 0.2);
-  --primary-rgba-30: rgba(251, 193, 5, 0.3);
-  --primary-rgba-40: rgba(251, 193, 5, 0.4);
-  --primary-rgba-50: rgba(251, 193, 5, 0.5);
-  --primary-rgba-60: rgba(251, 193, 5, 0.6);
-  --primary-rgba-70: rgba(251, 193, 5, 0.7);
-  --primary-rgba-80: rgba(251, 193, 5, 0.8);
-  --primary-rgba-90: rgba(251, 193, 5, 0.9);
+  --primary-100: #6200CF;
+  --primary-200: #5700B8;
+  --primary-300: #4B009E;
+  --primary--100: #8833E8;
+  --primary--200: #A566EB;
+  --primary--300: #C199EF;
+  --primary-rgba-0: rgba(107, 0, 228, 0);
+  --primary-rgba-10: rgba(107, 0, 228, 0.1);
+  --primary-rgba-20: rgba(107, 0, 228, 0.2);
+  --primary-rgba-30: rgba(107, 0, 228, 0.3);
+  --primary-rgba-40: rgba(107, 0, 228, 0.4);
+  --primary-rgba-50: rgba(107, 0, 228, 0.5);
+  --primary-rgba-60: rgba(107, 0, 228, 0.6);
+  --primary-rgba-70: rgba(107, 0, 228, 0.7);
+  --primary-rgba-80: rgba(107, 0, 228, 0.8);
+  --primary-rgba-90: rgba(107, 0, 228, 0.9);
   --secondary: #FFD519;
   --secondary-100: #ffd000;
   --secondary-200: #f2c600;
@@ -109,6 +110,7 @@
   --light-rgba-80: rgba(255, 255, 255, 0.8);
   --light-rgba-90: rgba(255, 255, 255, 0.9);
 }
+
 /* Skin Colors - Inverse */
 :root {
   --primary-inverse: #777;
@@ -118,6 +120,7 @@
   --dark-inverse: #FFF;
   --light-inverse: #777;
 }
+
 /* Grey Colors */
 :root {
   --grey: #969696;
